@@ -4,13 +4,30 @@ Vasilis spreekt over 4 principes die hij heeft onderzocht om exclusive design to
 Websites maken die ook goed toegankelijk zijn voor mensen met een beperking is voor hen super fijn. Zij kunnen dan weer een stukje onafhankelijker zijn en voelen. Dat is al meer dan genoeg reden om deze principes toe te passen.
 
 ## Study situation
-We begrijpen de verschillende contexten van mensen met een beperking niet goed genoeg met eigen invullingen. Ook niet als je empathie toont. Daarom is het heel goed om te onderzoeken hoe mensen met een beperking het web gebruiken en wat ze wel of niet prettig vinden.
+We begrijpen de verschillende contexten van mensen met een beperking niet goed genoeg met eigen invullingen. Ook niet als je empathie toont. We moeten daarom onderzoeken wat mensen met een beperking fijn vinden om te gebruiken. Of juist beter, wat ze niet fijn vinden om te gebruiken. Hierdoor kan je op betere ontwerpen komen en het web voor iedereen maken.
+
+### Wat ik hierbij heb gedaan
+De meeste websites beginnen standaard met een splashscreen en volgen dan op met tekst. Maar omdat Larissa blind is, is dit niet zo nuttig. Bij de eerste test ging ik kijken hoe Larissa zich door het web bevond. Dit deed ze met voornamelijk tabjes, dit gaf ze ook aan als erg prettig. Omdat de agenda meerdere kleuren had heb ik dit als verschillende onderwerpen bedacht. Elke keer wanneer ze over een link gaat, dan vult dat het hele scherm. Daarnaast kon Larissa tot mijn verbazing ook nog goed de kleuren zien en de tekst waarop ze focuste. 
 
 ## Ignore conventions
-Je moet je afvragen of de huidige standaarden van het web ook fijn en goed werken voor mensen met een beperking. Vaak is dat niet zo omdat deze standaarden zijn ontworpen voor en door ontwerpers. Daarom is het belangrijk om je af te vragen en testen of deze standaarden wel goed zijn.
+Veel ontwerpers gebruiken het web met de meest standaard conventies, je begint met een groot splashscreen en het moet er heel minimalistisch uitzien. Maar je moet je afvragen of het fijn is voor mensen met een beperking. Het kan er wel heel mooi bijvoorbeeld uitzien maar als er geen semantische html gebruikt is dan kunnen mensen die blind zijn het niet gebruiken.
+
+### Wat ik hierbij heb gedaan
+Hierbij is het bijna hetzelfde als bij study situation. Omdat ze tabben erg makkelijk vond, heb ik het zo gemaakt dat het hele scherm opvult elke keer als ze tabt. Daarnaast als ze op een link focust dan verschijnt er een enorme witte border omheen, waardoor ze dit als een link ziet. De font size is daarbij ook enorm gemaakt en het contrast tussen de achtergrond en het font is goed te zien. 
 
 ## Prioritise identity
-Het is goed om diegene erbij te betrekken als je een website maakt voor hem/haar. Dit werkt ook als je een grotere doelgroep hebt dan 1 persoon want dan laat je mensen testen die binnen de doelgroep vallen. Het is belangrijk om ze erbij te betrekken als je tot een goed resultaat wilt komen
+Het is goed om diegene erbij te betrekken als je een website maakt voor hem/haar. Dit werkt ook als je een grotere doelgroep hebt dan 1 persoon want dan laat je mensen testen die binnen de doelgroep vallen. Het is dan ook belangrijk om de testpersonen erbij te laten betrekken, en je applicatie een identiteit mee te geven voor die persoon. Dit kan bijvoorbeeld een hobby zijn, of de persoonlijkheid van de testpersoon.
+
+### Wat ik hierbij heb gedaan
+Toen we Larissa voor het eerst ontmoette, viel mij eigenlijk al vrij snel op dat ze een heel vrolijk persoon is. Ze praat graag met iedereen en biedt snel haar hulp aan andere aan. 
+
+
+
+
+
++-------------------------------------
+-+-+
++
 
 ## Add nonsense
-Het is altijd heel leuk om mensen blijer/vrolijker te maken met jouw website. Daarom is het ook goed om “onzin” toe te voegen. Dat kan weer tot leuke, interessante ideeën leiden.
+Mensen met een beperking kunnen bepaalde onderdelen van jouw website missen, bijvoorbeeld een grappig intro filmpje kan een blind iemand niet zien. Of een doof iemand niet horen. Het beste kan je dan nonsense toevoegen om de site leuker en meer plezierig te maken voor diegene. Er is bovendien niks mooiers om die persoon aan het lachen te maken. 
