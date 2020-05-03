@@ -14,3 +14,6 @@ gebruikt. Hierdoor kon ze alsnog overal doorheen tabben.
 
 ## Iteratie test 3
 Bij deze laatste test was het ontwerp al redelijk goed, ze kon het vrij makkelijk vinden, alleen was ze in de war door 1 klein ding. Dat was namelijk de categorie van het wk, onder die categorie zaten namelijk 3 andere categorieën, terwijl ze eigenlijk alleen 1 categorie verwacht had. Daarnaast kwam ik er al snel achter dat chrome bij haar anders stond ingesteld, waardoor de font size groter was dan eigenlijk had gemoeten. Hierdoor versprongen de kleuren en kwamen er meerdere kleuren op 1 pagina. 
+
+## Laatste iteratie
+Doordat veel andere studenten bij team Larissa met pijltjes toetsen gingen werken, raakte Larissa wel is in de war bij die van mij, terwijl ze het zelf het fijn vondt om alleen tab te gebruiken. Dit heb ik opgelost door met javascript ervoor te zorgen dat ze ook de pijltjestoetsen kan gebruiken. De elementen focussen zich nu met tab en de pijltjestoetsen. Dit zorgt er waarschijnlijk voor dat ze niet meer in de war rijkt. Daarnaast heb ik nog grappige zinnetjes toegevoegd en een paar geluidseffecten voor de nonsense. 
